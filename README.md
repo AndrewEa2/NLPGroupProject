@@ -22,3 +22,19 @@ python -m ipykernel install --user --name nlp-group-project --display-name "Pyth
 py -3.13 -m pip install --user -r requirements.txt
 py -3.13 -m ipykernel install --user --name nlp-group-project-py313 --display-name "Python 3.13 (NLP Group Project)"
 ```
+
+## Prepare data
+
+Inspect the data:
+
+```powershell
+python scripts/data_setup.py
+```
+
+Create the train/validation/test split with:
+
+```powershell
+python scripts/make_splits.py
+```
+
+This writes `outputs/split_manifest.csv` 

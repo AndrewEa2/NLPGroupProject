@@ -1,6 +1,11 @@
-# Supported runtime: CPython 3.13
+# Supported runtime: Python 3.13
+--extra-index-url https://download.pytorch.org/whl/cu132
 numpy==2.2.4
 pandas==2.2.3
 scikit-learn==1.6.1
 nltk==3.9.1
 ipykernel==7.4.0
+python-dotenv==1.2.4
+torch==2.15.0+cu132
+transformers
+accelerate
