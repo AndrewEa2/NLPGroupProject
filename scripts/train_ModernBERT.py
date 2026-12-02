@@ -41,7 +41,7 @@ def load_splits():
 
 class EmailDataset(Dataset):
     def __init__(self, data, tokenizer):
-        self.tokens = tokenizer(data["text"].tolist(), truncation=True, max_length=512)
+        self.tokens = tokenizer(data["text"].tolist(), truncation=True, max_length=1024)
         self.labels = data["label"].map(LABELS).tolist()
 
     def __len__(self):
@@ -65,7 +65,7 @@ def train():
         args=TrainingArguments(
             output_dir=str(OUTPUT_PATH),
             num_train_epochs=1,
-            per_device_train_batch_size=6,
+            per_device_train_batch_size=4,
             learning_rate=2e-5,
             save_strategy="no",
             report_to="none",
